@@ -1,0 +1,52 @@
+PIPSRouteManager class is used for evaluating route path from point to point.
+
+Referenced from: [[PIPSSdk|Class-PIPSSdk]].
+
+## Public methods
+
+### Function addRouteListener
+```Objective-C
+- (void)addRouteListener:(nullable id<PIPSRouteListener>)listener;
+```
+
+Function is used for adding [[PIPSRouteListener|Class-PIPSRouteListener]] class element which will notify about evaluated route path from your position to target point.
+
+##### Parameters
+ * `listener` — [[PIPSRouteListener|Class-PIPSRouteListener]] class element.
+
+### Function removeRouteListener
+```Objective-C
+- (void)removeRouteListener:(nullable id<PIPSRouteListener>)listener;
+```
+
+Function is used for removing previously added [[PIPSRouteListener|Class-PIPSRouteListener]] class element.
+
+##### Parameters
+ * `listener` — [[PIPSRouteListener|Class-PIPSRouteListener]] class element.
+
+### Function setTarget
+```Objective-C
+- (void)setTarget:(nonnull PIPSLocationPoint *)target;
+```
+
+Function is used for setting target point in your location. Through listener you will be notified about new paths to target point.
+
+##### Parameters
+ * `target` — [[PIPSLocationPoint|Class-PIPSLocationPoint]] class element, shows the metric coordinates to the target point in your sublocation.
+
+### Function addTarget
+```Objective-C
+- (void)addTarget:(nonnull PIPSLocationPoint *)target;
+```
+
+Function is used for adding target point in your location. Through listener you will be notified about all the paths to all target points you added.
+
+##### Parameters
+ * `target` — [[PIPSLocationPoint|Class-PIPSLocationPoint]] class element, shows the metric coordinates to the target point in your sublocation.
+
+### Function clearTargets
+```Objective-C
+- (void)clearTargets;
+```
+
+Function is used for removing all the target points to where the routes were built.
